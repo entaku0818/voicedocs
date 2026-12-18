@@ -1,5 +1,23 @@
 # シンプル文字起こし アイコン更新 — 2026-12-17
 
+## 最終採用 — 2026-12-18
+
+ユーザー選択により、以下の顔なしB案を採用。下記の青い波形案は検討履歴であり、現行資産は黄色の紙アイコン。
+
+![採用した顔なしB案](cute/B-no-face.png)
+
+- 採用元: `cute/B-no-face.png`（1254×1254、不透明）。デザイン変更・再生成なし。
+- 反映先: `voicedocs/Assets.xcassets/AppIcon.appiconset/icon.png`。sipsで1024×1024へ縮小、不透明（hasAlpha: no）を確認。
+- 縮小後も顔がなく、黄色背景・白い紙・太い輪郭・折れた角・上部2本の線・配置と余白が保たれていることを目視確認。
+- `Contents.json`のuniversal / iOS / 1024x1024 / icon.png参照、Debug・Releaseの`ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon`を確認。
+- fetch後のmainとorigin/main一致を確認して着手。既存の未追跡`alternatives/`、`soft/`、cute内の未採用候補、`docs/ios-idle-lock-2026-12-06.md`を保全し、対象外とした。
+- 今回は画像資産のみの変更。前回の111成功・5スキップ・0失敗を参考に、ユーザー指示どおり全面テストは再実行せず、資産確認とSimulatorビルドで検証。
+- ビルド結果: iPhone 17 Pro / iOS 26.5 / arm64、`-skipMacroValidation CODE_SIGNING_ALLOWED=NO build`で **BUILD SUCCEEDED**、終了コード0。既存コードの警告は残るが、アイコン資産のエラーなし。ログ: `/tmp/voicedocs-icon-adopted-build.log`。
+- `git diff --check`: 成功。
+- 実機ホーム画面・OSのダーク/色合い調整・App Store表示は未確認。審査提出・公開なし。
+
+## 初回案（検討履歴）
+
 音声から文字への変換を「波形 → 文字の行」で表現。濃い青と白の高コントラスト、太い丸端の形で、小さい表示でも判別しやすくした。
 
 ## 比較
