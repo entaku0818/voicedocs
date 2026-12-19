@@ -1,4 +1,1 @@
-Stability improvements.
-
-- Fixed a problem where ads were not displayed correctly
-- Improved behavior while recording and transcribing
+Updated the app icon.
